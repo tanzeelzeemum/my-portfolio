@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanzeel Zeemum | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-950 text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-slate-950/80 backdrop-blur-lg z-50 border-b border-cyan-400/20">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-cyan-400">Tanzeel.dev</h1>
+      <div class="space-x-6 hidden md:block">
+        <a href="#home" class="hover:text-cyan-400">Home</a>
+        <a href="#about" class="hover:text-cyan-400">About</a>
+        <a href="#skills" class="hover:text-cyan-400">Skills</a>
+        <a href="#projects" class="hover:text-cyan-400">Projects</a>
+        <a href="#contact" class="hover:text-cyan-400">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="min-h-screen flex items-center pt-24 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+
+      <div>
+        <p class="text-cyan-400 text-lg mb-3">👋 Hello, I am</p>
+        <h1 class="text-5xl md:text-6xl font-extrabold leading-tight">
+          Tanzeel Zeemum
+        </h1>
+        <h2 class="text-2xl mt-4 text-gray-300">
+          CSE Student & Future Software Developer 🚀
+        </h2>
+        <p class="mt-6 text-gray-400 leading-7">
+          I am a 6th semester CSE student at International Islamic University Chittagong.
+          I love programming, problem solving, and building smart web projects.
+        </p>
+
+        <div class="mt-8 flex gap-4">
+          <a href="#projects" class="bg-cyan-400 text-slate-950 px-6 py-3 rounded-full font-bold hover:bg-cyan-300 transition">
+            View Projects
+          </a>
+          <a href="#contact" class="border border-cyan-400 px-6 py-3 rounded-full hover:bg-cyan-400 hover:text-slate-950 transition">
+            Contact Me
+          </a>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <div class="relative">
+          <div class="absolute inset-0 bg-cyan-400 blur-3xl opacity-30 rounded-full"></div>
+          <img src="assets/images/profile.jpg.jpeg" 
+               class="relative w-72 h-72 md:w-96 md:h-96 object-cover rounded-full border-4 border-cyan-400 shadow-2xl shadow-cyan-500/30" 
+               alt="Tanzeel Profile Picture">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 px-6 bg-slate-900">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6">About Me 👨‍💻</h2>
+      <p class="text-gray-300 text-lg leading-8">
+        I am currently studying Computer Science and Engineering at
+        <span class="text-cyan-400 font-semibold">International Islamic University Chittagong</span>.
+        I am in my <span class="text-cyan-400 font-semibold">6th semester</span>.
+        My goal is to become a skilled developer by improving my programming,
+        web development, and software engineering knowledge.
+      </p>
+    </div>
+  </section>
+
+  <!-- Info Cards -->
+  <section class="py-16 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+      <div class="bg-slate-900 p-6 rounded-2xl border border-cyan-400/20 hover:scale-105 transition">
+        <h3 class="text-2xl mb-2">🎓 University</h3>
+        <p class="text-gray-400">International Islamic University Chittagong</p>
+      </div>
+
+      <div class="bg-slate-900 p-6 rounded-2xl border border-cyan-400/20 hover:scale-105 transition">
+        <h3 class="text-2xl mb-2">📚 Department</h3>
+        <p class="text-gray-400">Computer Science & Engineering</p>
+      </div>
+
+      <div class="bg-slate-900 p-6 rounded-2xl border border-cyan-400/20 hover:scale-105 transition">
+        <h3 class="text-2xl mb-2">🔥 Semester</h3>
+        <p class="text-gray-400">6th Semester</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20 px-6 bg-slate-900">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-12">My Skills ⚡</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-slate-950 p-8 rounded-2xl shadow-lg border border-cyan-400/20 hover:border-cyan-400 transition">
+          <h3 class="text-3xl mb-3">C</h3>
+          <p class="text-gray-400">Basic programming, logic building, and problem solving.</p>
+        </div>
+
+        <div class="bg-slate-950 p-8 rounded-2xl shadow-lg border border-cyan-400/20 hover:border-cyan-400 transition">
+          <h3 class="text-3xl mb-3">C++</h3>
+          <p class="text-gray-400">Object-oriented programming and competitive problem solving.</p>
+        </div>
+
+        <div class="bg-slate-950 p-8 rounded-2xl shadow-lg border border-cyan-400/20 hover:border-cyan-400 transition">
+          <h3 class="text-3xl mb-3">Java</h3>
+          <p class="text-gray-400">OOP concepts, classes, objects, and software development basics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project -->
+  <section id="projects" class="py-20 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-10">My Project 💼</h2>
+
+      <div class="bg-slate-900 rounded-3xl p-8 border border-cyan-400/20 shadow-xl">
+        <h3 class="text-3xl font-bold text-cyan-400 mb-4">Samsung E-commerce Website</h3>
+        <p class="text-gray-300 mb-6">
+          A front-end e-commerce website project based on Samsung mobile phones.
+          It includes a modern design, product section, and attractive UI.
+        </p>
+
+        <a href="https://tanzeelzeemum.github.io/samsung-ecommerce/" target="_blank"
+           class="inline-block bg-cyan-400 text-slate-950 px-8 py-3 rounded-full font-bold hover:bg-cyan-300 transition">
+          Visit Live Project 🔗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 bg-slate-900">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6">Contact Me 📩</h2>
+      <p class="text-gray-400 mb-8">
+        Feel free to contact me for projects, collaboration, or learning together.
+      </p>
+
+      <div class="flex flex-col md:flex-row justify-center gap-4">
+        <a href="mailto:your-email@gmail.com" class="bg-cyan-400 text-slate-950 px-6 py-3 rounded-full font-bold">
+          Email Me
+        </a>
+        <a href="https://github.com/tanzeelzeemum" target="_blank" class="border border-cyan-400 px-6 py-3 rounded-full hover:bg-cyan-400 hover:text-slate-950 transition">
+          GitHub Profile
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center text-gray-500">
+    <p>© 2026 Tanzeel Zeemum. Made with ❤️ using Tailwind CSS.</p>
+  </footer>
+
+</body>
+</html>
